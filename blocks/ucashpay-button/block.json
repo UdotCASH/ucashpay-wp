@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"name": "ucashpay/button",
+	"version": "0.1.0",
+	"title": "U.CASH Pay Button",
+	"category": "widgets",
+	"icon": "money-alt",
+	"description": "A Pay / Donate with U.CASH button (crypto + cards).",
+	"keywords": ["pay", "donate", "crypto", "ucash", "bitcoin"],
+	"supports": { "html": false },
+	"attributes": {
+		"amount": { "type": "string", "default": "10" },
+		"currency": { "type": "string", "default": "USD" },
+		"title": { "type": "string", "default": "" },
+		"buttonText": { "type": "string", "default": "Pay with U.CASH" }
+	},
+	"textdomain": "ucashpay",
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}
